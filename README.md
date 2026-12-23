@@ -2,13 +2,15 @@
 
 ![54 low-poly places](cover.jpg)
 
-[![The camera moves through ten of the places](preview.gif)](preview.mp4)
-
-[Watch the 40-second video](preview.mp4)
+![The camera moves through ten of the places](preview.gif)
 
 54 complete low-poly 3D places and 16 props for games, films and videos: streets, rooms, stages, forests, a fishing village, an undersea city and more.
 
 **[Download free (zip, 95 MB)](https://github.com/osmmaankhan/low-poly-places/releases/latest/download/low-poly-places-v1.0.zip)** · **[Support this work: get it on Gumroad for $5](https://osmmaankhan.gumroad.com/l/low-poly-places)**
+
+Watch the 40-second video:
+
+https://github.com/user-attachments/assets/727026ab-e0e0-4c83-8ed6-f059624e2da8
 
 The files are the same in both places. If the pack helps you, you can support the next one:
 
